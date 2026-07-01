@@ -1,0 +1,12 @@
+{
+  "_note": "Illustrative series shaped from published EEA/Eurostat ranges - not official values. Waste in thousand tonnes (total generated), GDP in EUR per capita.",
+  "base_year": 2014,
+  "waste_kt": {
+    "DE": { "2014": 387000, "2016": 401000, "2018": 405000, "2020": 410000, "2022": 408000 },
+    "FR": { "2014": 324000, "2016": 330000, "2018": 342000, "2020": 310000, "2022": 315000 }
+  },
+  "gdp_eur_pc": {
+    "DE": { "2014": 34500, "2016": 36000, "2018": 38500, "2020": 38000, "2022": 40500 },
+    "FR": { "2014": 31000, "2016": 32000, "2018": 33500, "2020": 32000, "2022": 34500 }
+  }
+}

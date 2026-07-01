@@ -1,0 +1,56 @@
+{
+  "version": "2.0",
+  "class": "dataset",
+  "label": "Municipal waste by waste management operations (sample fixture, not live Eurostat data)",
+  "source": "FIXTURE - shaped like Eurostat env_wasmun, values are illustrative",
+  "updated": "2026-06-29",
+  "id": ["freq", "unit", "wst_oper", "geo", "time"],
+  "size": [1, 1, 4, 3, 2],
+  "dimension": {
+    "freq": {
+      "label": "Time frequency",
+      "category": { "index": { "A": 0 }, "label": { "A": "Annual" } }
+    },
+    "unit": {
+      "label": "Unit of measure",
+      "category": { "index": { "THS_T": 0 }, "label": { "THS_T": "Thousand tonnes" } }
+    },
+    "wst_oper": {
+      "label": "Waste management operations",
+      "category": {
+        "index": { "GEN": 0, "RCY": 1, "DSP_L": 2, "DSP_I": 3 },
+        "label": {
+          "GEN": "Waste generated",
+          "RCY": "Recycling and composting",
+          "DSP_L": "Landfill",
+          "DSP_I": "Incineration / energy recovery"
+        }
+      }
+    },
+    "geo": {
+      "label": "Geopolitical entity (reporting)",
+      "category": {
+        "index": { "DE": 0, "FR": 1, "RO": 2 },
+        "label": { "DE": "Germany", "FR": "France", "RO": "Romania" }
+      }
+    },
+    "time": {
+      "label": "Period of time",
+      "category": { "index": { "2020": 0, "2022": 1 }, "label": { "2020": "2020", "2022": "2022" } }
+    }
+  },
+  "value": {
+    "0": 50000, "1": 49000,
+    "2": 38000, "3": 39000,
+    "4": 5000,  "5": 8000,
+    "6": 33500, "7": 33000,
+    "8": 16000, "9": 17000,
+    "10": 600,
+    "12": 500,  "13": 400,
+    "14": 6000, "15": 5500,
+    "16": 4000, "17": 6500,
+    "18": 16000, "19": 16400,
+    "20": 16000, "21": 16500,
+    "22": 400,   "23": 900
+  }
+}

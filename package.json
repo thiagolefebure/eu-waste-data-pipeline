@@ -1,0 +1,12 @@
+{
+  "name": "waste-data-pipeline-scripts",
+  "private": true,
+  "type": "module",
+  "description": "Root tooling for batch fact-sheet generation (shares jsPDF with frontend).",
+  "scripts": {
+    "factsheets": "node scripts/generate_factsheets.mjs"
+  },
+  "dependencies": {
+    "jspdf": "^2.5.2"
+  }
+}

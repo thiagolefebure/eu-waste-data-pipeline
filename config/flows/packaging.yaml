@@ -1,0 +1,23 @@
+# Packaging waste flow. Demonstrates the framework generalising to a flow with
+# a breakdown dimension (material) and a per-material target vector.
+stream: PKG
+stream_label: Packaging waste
+dataset: env_waspac
+unit: THS_T
+group_dim: material            # the breakdown dimension carried in the data
+
+operations:
+  total: GEN
+  recycled: [RCY]
+  required: [GEN, RCY]
+  components: []               # no treatment-component reconciliation for this flow
+
+# PPWD 94/62/EC (am. 2018), Art. 6 recycling targets, by material.
+# (metal simplified to a single code here for the demo.)
+targets_by_group:
+  PL: { 2025: 50, 2030: 55 }   # plastic
+  GL: { 2025: 70, 2030: 75 }   # glass
+  PA: { 2025: 75, 2030: 85 }   # paper and board
+
+qa_thresholds:
+  yoy_max_pct_change: 25.0

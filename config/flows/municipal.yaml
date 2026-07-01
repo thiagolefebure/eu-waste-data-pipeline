@@ -1,0 +1,23 @@
+# Municipal waste flow.
+stream: MUN
+stream_label: Municipal waste
+dataset: env_wasmun
+unit: THS_T
+group_dim: null
+
+operations:
+  total: GEN
+  recycled: [RCY]
+  required: [GEN, RCY, DSP_L, DSP_I]
+  components: [RCY, DSP_L, DSP_I]   # should reconcile with GEN
+
+# WFD 2008/98/EC (am. 2018): preparing for reuse + recycling of municipal waste.
+targets:
+  2025: 55
+  2030: 60
+  2035: 65
+
+qa_thresholds:
+  internal_consistency_warn_pct: 1.0
+  internal_consistency_error_pct: 5.0
+  yoy_max_pct_change: 25.0

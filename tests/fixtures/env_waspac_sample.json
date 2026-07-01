@@ -1,0 +1,49 @@
+{
+  "version": "2.0",
+  "class": "dataset",
+  "label": "Packaging waste by material and management operation (sample fixture, not live Eurostat data)",
+  "source": "FIXTURE - shaped like Eurostat env_waspac, values are illustrative",
+  "updated": "2026-06-29",
+  "id": ["freq", "unit", "material", "wst_oper", "geo", "time"],
+  "size": [1, 1, 3, 2, 2, 2],
+  "dimension": {
+    "freq": { "label": "Time frequency", "category": { "index": { "A": 0 }, "label": { "A": "Annual" } } },
+    "unit": { "label": "Unit", "category": { "index": { "THS_T": 0 }, "label": { "THS_T": "Thousand tonnes" } } },
+    "material": {
+      "label": "Packaging material",
+      "category": {
+        "index": { "PL": 0, "GL": 1, "PA": 2 },
+        "label": { "PL": "Plastic", "GL": "Glass", "PA": "Paper and board" }
+      }
+    },
+    "wst_oper": {
+      "label": "Waste management operations",
+      "category": {
+        "index": { "GEN": 0, "RCY": 1 },
+        "label": { "GEN": "Packaging waste generated", "RCY": "Recycling" }
+      }
+    },
+    "geo": {
+      "label": "Geopolitical entity (reporting)",
+      "category": { "index": { "DE": 0, "FR": 1 }, "label": { "DE": "Germany", "FR": "France" } }
+    },
+    "time": {
+      "label": "Period of time",
+      "category": { "index": { "2020": 0, "2022": 1 }, "label": { "2020": "2020", "2022": "2022" } }
+    }
+  },
+  "value": {
+    "0": 2900, "1": 3000,
+    "2": 2100, "3": 2200,
+    "4": 1450, "5": 1600,
+    "6": 600,  "7": 660,
+    "8": 2450, "9": 2500,
+    "10": 2350, "11": 2400,
+    "12": 1850,
+    "14": 1650, "15": 2500,
+    "16": 3900, "17": 4000,
+    "18": 3400, "19": 3500,
+    "20": 2900, "21": 3100,
+    "22": 2350, "23": 2450
+  }
+}
