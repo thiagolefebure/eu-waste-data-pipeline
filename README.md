@@ -9,12 +9,6 @@ against EU Waste Framework Directive targets, and produces public-facing
 outputs — mirroring how the European Environment Agency tracks progress on
 waste and the circular economy.
 
-> Built as a portfolio piece for the EEA *Expert in Waste Data Reporting* role
-> (Circular Economy and Clean Industry unit). It deliberately exercises the
-> three pillars of that role — data-lifecycle management, reporting-exchange
-> tooling, and public-facing indicator products — plus the translation of
-> policy needs into data requirements (see `docs/policy-to-data-spec.md`).
-
 ## Architecture
 
 ```
